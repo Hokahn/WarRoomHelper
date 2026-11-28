@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wr_parchment"
+    android:paddingTop="40dp"
+    android:paddingBottom="50dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp">
+
+    <RelativeLayout
+        android:id="@+id/headerContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MOVEMENT OPERATIONS"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:fontFamily="sans-serif-black"
+            android:layout_centerInParent="true"/>
+
+        <TextView
+            android:id="@+id/tvTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textSize="20sp"
+            android:textColor="@color/wr_red"
+            android:textStyle="bold"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"/>
+    </RelativeLayout>
+
+    <Spinner
+        android:id="@+id/spinnerCurrentNation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/headerContainer"/>
+
+    <TextView
+        android:id="@+id/tvRound"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Round 1"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/wr_text"
+        android:layout_marginStart="10dp"
+        app:layout_constraintBottom_toBottomOf="@+id/spinnerCurrentNation"
+        app:layout_constraintStart_toEndOf="@+id/spinnerCurrentNation"
+        app:layout_constraintTop_toTopOf="@+id/spinnerCurrentNation"/>
+
+    <EditText
+        android:id="@+id/etOilBid"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:hint="🛢️ Bid"
+        android:inputType="number"
+        app:layout_constraintBottom_toBottomOf="@+id/spinnerCurrentNation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/headerContainer"/>
+
+    <GridLayout
+        android:id="@+id/gridMatrix"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="5dp"
+        android:columnCount="3"
+        android:rowCount="3"
+        app:layout_constraintBottom_toTopOf="@+id/btnFinishPlanning"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerCurrentNation">
+
+        <include layout="@layout/item_order_slot" android:id="@+id/slot1" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot2" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot3" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot4" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot5" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot6" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot7" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot8" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+        <include layout="@layout/item_order_slot" android:id="@+id/slot9" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1"/>
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exit"
+        android:backgroundTint="#757575"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnFinishPlanning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Finish Planning"
+        android:backgroundTint="@color/wr_gold"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

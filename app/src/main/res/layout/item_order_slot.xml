@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:elevation="4dp"
+    android:layout_margin="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/black"
+        android:padding="2dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/tvSlotNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ACTION 1"
+            android:textColor="@color/wr_gold"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-black"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+
+        <EditText
+            android:id="@+id/etCommand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID"
+            android:gravity="center"
+            android:background="@null"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:inputType="number" />
+
+        <TextView
+            android:id="@+id/tvCommandResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="#3F51B5"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"/>
+
+        <EditText
+            android:id="@+id/etTarget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Loc"
+            android:gravity="center"
+            android:background="@null"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:inputType="textCapCharacters" />
+
+        <TextView
+            android:id="@+id/tvTargetResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:gravity="center"
+            android:textSize="12sp"
+            android:textColor="#009688"/>
+    </LinearLayout>
+</LinearLayout>

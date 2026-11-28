@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/wr_parchment"
+    android:paddingTop="40dp"
+    android:paddingBottom="100dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <TextView
+        android:id="@+id/tvRoundTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ROUND 1"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="@color/wr_text"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvGameInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Info"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:textColor="@color/wr_text"
+        android:layout_marginBottom="20dp"/>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#10000000"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp">
+
+        <LinearLayout
+            android:id="@+id/llNationsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check box when supply lines are disrupted"
+        android:textStyle="bold"
+        android:textColor="@color/wr_text"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnStartRound"
+        android:layout_width="250dp"
+        android:layout_height="70dp"
+        android:text="START ROUND"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/wr_gold"/>
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exit to Main Menu"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/wr_text"/>
+
+</LinearLayout>

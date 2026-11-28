@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="wr_parchment">#E8DEC0</color> <color name="wr_gold">#C5A059</color>      <color name="wr_red">#D32F2F</color>
+    <color name="wr_text">#1A1A1A</color>      <color name="wr_dark_bg">#2D2D2D</color>
+</resources>
